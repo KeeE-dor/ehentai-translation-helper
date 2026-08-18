@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "ExHentai 汉化版快速搜索",
+  "version": "1.1",
+  "description": "在 ExHentai/E-Hentai 中快速搜索画廊的汉化版本。",
+  "permissions": ["contextMenus"],
+  "host_permissions": [
+    "*://exhentai.org/*",
+    "*://e-hentai.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://exhentai.org/*", "*://e-hentai.org/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
